@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+title: "EU EAA & WCAG 2.2 AA Accessibility Benchmark (Open Dataset)"
+message: "If you use this dataset, please cite it and credit EAAPulse (https://eaapulse.com)."
+type: dataset
+authors:
+  - name: "EAAPulse (SlateRule)"
+    website: "https://eaapulse.com"
+license: CC-BY-4.0
+url: "https://eaapulse.com/benchmarks/eu-ecommerce-eaa-index"
+repository-code: "https://github.com/karimdjermoun-svg/eu-eaa-accessibility-benchmark"
