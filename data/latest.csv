@@ -1,0 +1,21 @@
+rank,domain,score,grade,band,checks_passed,checks_total,critical,serious,moderate,minor,top_issue,checked_at,live_scan_url
+1,netlify.com,96,A+,Strong,19,20,0,0,1,0,eaa-statement-link,2026-12-24T01:57:59.244Z,https://eaapulse.com/?url=https://netlify.com
+2,notion.so,92,A,Strong,18,20,0,0,2,0,landmarks-skip,2026-12-24T01:57:56.638Z,https://eaapulse.com/?url=https://notion.so
+3,stripe.com,92,A,Strong,18,20,0,0,2,0,landmarks-skip,2026-12-24T01:57:55.987Z,https://eaapulse.com/?url=https://stripe.com
+4,github.com,91,A,Strong,18,20,0,0,3,0,duplicate-id,2026-12-24T01:57:55.463Z,https://eaapulse.com/?url=https://github.com
+5,digitalocean.com,88,B,Strong,17,20,0,0,3,0,heading-hierarchy,2026-12-24T01:57:58.783Z,https://eaapulse.com/?url=https://digitalocean.com
+6,shopify.com,88,B,Strong,18,20,0,1,1,0,media-autoplay,2026-12-24T01:57:55.487Z,https://eaapulse.com/?url=https://shopify.com
+7,atlassian.com,86,B,Strong,18,20,0,0,22,0,duplicate-id,2026-12-24T01:57:58.118Z,https://eaapulse.com/?url=https://atlassian.com
+8,intercom.com,86,B,Strong,17,20,0,0,5,0,landmarks-skip,2026-12-24T01:57:58.965Z,https://eaapulse.com/?url=https://intercom.com
+9,sentry.io,86,B,Strong,18,20,0,0,24,0,duplicate-id,2026-12-24T01:57:58.025Z,https://eaapulse.com/?url=https://sentry.io
+10,vercel.com,84,B,Needs Fixes,18,20,1,0,1,0,viewport-zoom,2026-12-24T01:57:56.055Z,https://eaapulse.com/?url=https://vercel.com
+11,figma.com,83,B,Needs Fixes,17,20,0,2,2,0,link-name,2026-12-24T01:57:57.238Z,https://eaapulse.com/?url=https://figma.com
+12,twilio.com,78,C,Needs Fixes,16,20,0,0,30,0,heading-hierarchy,2026-12-24T01:57:57.750Z,https://eaapulse.com/?url=https://twilio.com
+13,supabase.com,76,C,Needs Fixes,15,20,0,1,4,0,inline-contrast,2026-12-24T01:57:56.438Z,https://eaapulse.com/?url=https://supabase.com
+14,hubspot.com,72,C,Needs Fixes,17,20,3,1,1,0,button-name,2026-12-24T01:57:58.979Z,https://eaapulse.com/?url=https://hubspot.com
+15,linear.app,70,C,Needs Fixes,16,20,1,0,9,0,button-name,2026-12-24T01:57:56.399Z,https://eaapulse.com/?url=https://linear.app
+16,cloudflare.com,66,D,Needs Fixes,15,20,0,1,14,0,media-autoplay,2026-12-24T01:57:33.676Z,https://eaapulse.com/?url=https://cloudflare.com
+17,datadoghq.com,60,D,Needs Fixes,15,20,0,361,7,0,link-name,2026-12-24T01:57:57.835Z,https://eaapulse.com/?url=https://datadoghq.com
+18,gitlab.com,60,D,Needs Fixes,15,20,2,1,2,0,button-name,2026-12-24T01:57:58.942Z,https://eaapulse.com/?url=https://gitlab.com
+19,resend.com,53,F,At Risk,14,20,1,2,17,0,viewport-zoom,2026-12-24T01:57:56.478Z,https://eaapulse.com/?url=https://resend.com
+20,posthog.com,29,F,At Risk,13,20,5,11,22,0,button-name,2026-12-24T01:57:57.732Z,https://eaapulse.com/?url=https://posthog.com
