@@ -1,6 +1,6 @@
 # EU EAA & WCAG 2.2 AA Accessibility Benchmark (Open Dataset)
 
-[![EAAPulse Live Badge](https://eaapulse.com/badge/eaapulse.com.svg)](https://eaapulse.com/badges) [![GitHub Marketplace Action](https://img.shields.io/badge/GitHub%20Marketplace-EAAPulse%20Action-2088FF?logo=githubactions&logoColor=white)](https://github.com/marketplace/actions/eaapulse-wcag-2-2-eaa-pre-audit) [![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg)](LICENSE)
+[![EAAPulse Live Badge](https://eaapulse.com/badge/eaapulse.com.svg)](https://eaapulse.com/badges) [![GitHub Marketplace Action](https://img.shields.io/badge/GitHub%20Marketplace-EAAPulse%20Action-2088FF?logo=githubactions&logoColor=white)](https://github.com/marketplace/actions/eaapulse-wcag-2-2-eaa-pre-audit) [![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg)](LICENSE) [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25587695.svg)](https://doi.org/10.5281/zenodo.25587695)
 
 Reproducible open dataset measuring automated **WCAG 2.2 AA & European Accessibility Act (EAA)** technical readiness across 20 major SaaS, fintech, developer-platform, and e-commerce homepages.
 
